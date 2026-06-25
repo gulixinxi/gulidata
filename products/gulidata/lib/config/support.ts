@@ -1,0 +1,15 @@
+export const supportConfig = {
+  productName: "谷粒资料宝",
+  version: "v0.1.0 客户预览版",
+  company: "谷粒系软件",
+  slogan: "让混乱文件自动进入秩序",
+  websiteUrl: "https://guli123.vip",
+  feedbackUrl: "mailto:guli@guli123.vip?subject=谷粒资料宝问题反馈",
+  qqNumber: "81280355",
+  qqUrl: "tencent://message/?uin=81280355&Site=谷粒资料宝&Menu=yes",
+  wechatId: "请填写客服微信",
+  wechatQrHint: "正式发布前可替换为微信二维码或企微客服二维码。",
+  serviceTime: "工作日 9:00-18:00",
+  supportEmail: "guli@guli123.vip",
+  ecosystemItems: ["谷粒资料宝", "谷粒知识宝", "谷粒 AI 工具箱"],
+} as const;

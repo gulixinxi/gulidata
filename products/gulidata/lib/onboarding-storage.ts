@@ -1,0 +1,32 @@
+export {
+  defaultOnboardingSafetyMode,
+  defaultStoredOnboardingState,
+  clearOnboardingOpenRequest,
+  consumeOnboardingOpenRequest,
+  getOnboardingClassificationLabel,
+  getOnboardingDirectoryDisplayLabel,
+  getOnboardingDirectoryLabel,
+  getOnboardingModeLabel,
+  getOnboardingNextStep,
+  getOnboardingPrimaryButtonLabel,
+  getOnboardingStepByModelMode,
+  getOnboardingStepIndex,
+  onboardingStorageKey,
+  onboardingOpenRequestKey,
+  onboardingStepMeta,
+  onboardingStepOrder,
+  requestOnboardingOpen,
+  readStoredOnboardingState,
+  resolveOnboardingState,
+  toLegacyOnboardingState,
+  writeStoredOnboardingState,
+} from "@/lib/onboarding/state";
+
+export type {
+  OnboardingArchiveMode,
+  OnboardingClassificationScheme,
+  OnboardingScenario,
+  OnboardingState,
+  OnboardingStepId,
+  StoredOnboardingState,
+} from "@/lib/onboarding/state";

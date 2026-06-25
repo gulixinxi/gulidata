@@ -1,0 +1,62 @@
+node_modules/
+dist/
+build/
+.next/
+out/
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+venv-heavy-ai/
+__pycache__/
+*.pyc
+*.egg-info/
+graphify-out/
+.cache/
+coverage/
+
+# Rust build artifacts
+src-tauri/target/
+Cargo.lock
+
+# Logs, temp, artifacts
+*.log
+*.tmp
+*.pid
+*.pdb
+*.exe
+
+# Images and media
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.ico
+
+# Large model files
+*.gguf
+*.ggml
+*.model
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+.vs/
+
+# Meta Kim state (runtime, not source)
+.meta-kim/state/
+
+# Playwright test artifacts
+playwright-report/
+playwright-report-smoke*/
+playwright-smoke-results*/
+test-results/
+e2e/**/trace.zip
+
+# Backend data (runtime, not source)
+backend/data/tmp*

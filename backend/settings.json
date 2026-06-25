@@ -1,0 +1,170 @@
+{
+  "schema_version": 2,
+  "current_workspace_id": "default",
+  "current_user_id": "local",
+  "user_preferences": {
+    "theme": "light",
+    "language": "zh-CN",
+    "sidebar_collapsed": false,
+    "layout_density": "comfortable",
+    "default_view_mode": "grid",
+    "search": {
+      "default_mode": "global",
+      "show_history": true,
+      "recent_queries": []
+    },
+    "ocr": {
+      "auto_extract_after_archive": false,
+      "language": "zh-CN",
+      "batch_size": 10
+    },
+    "duplicates": {
+      "threshold": 0.92,
+      "auto_group": true
+    }
+  },
+  "workspace_settings": {
+    "workspace_id": "default",
+    "auto_scan": true,
+    "scan_paths": [
+      "D:\\迅雷下载",
+      "C:\\Users\\Administrator\\Desktop\\mindsysy"
+    ],
+    "excluded_paths": [],
+    "file_type_filters": [],
+    "workspace_name": "默认空间",
+    "home_page": "/assets"
+  },
+  "system_config": {
+    "ai_confidence_threshold": 0.7,
+    "auto_archive": false,
+    "ai_api_key": "sk-7931507a71814f2ebd442ef377c12e02",
+    "ai_model": "deepseek-chat",
+    "ai_temperature": 0.7,
+    "ai_providers": [
+      {
+        "id": "cloud-deepseek-chat",
+        "name": "DeepSeek Chat",
+        "display_name": "DeepSeek Chat",
+        "provider": "deepseek",
+        "base_url": "https://api.deepseek.com/v1",
+        "model": "deepseek-chat",
+        "api_key": "sk-7931507a71814f2ebd442ef377c12e02",
+        "enabled": true,
+        "capabilities": [
+          "text"
+        ],
+        "weight": 1
+      },
+      {
+        "id": "recommended-local-1780459659836",
+        "name": "本地推荐 · qwen2.5:1.5b",
+        "display_name": "本地推荐 · qwen2.5:1.5b",
+        "provider": "local",
+        "base_url": "http://127.0.0.1:11434/v1",
+        "model": "qwen2.5:1.5b",
+        "api_key": null,
+        "enabled": true,
+        "capabilities": [
+          "text",
+          "embedding"
+        ],
+        "weight": 1
+      }
+    ],
+    "ai_routing": {
+      "text_model_id": "cloud-deepseek-chat",
+      "vision_model_id": "",
+      "video_model_id": "",
+      "embedding_model_id": "recommended-local-1780459659836",
+      "rotation_enabled": false
+    },
+    "vector_db": "chroma",
+    "chroma_host": "localhost",
+    "chroma_port": "8000",
+    "extraction": {
+      "include_summary": true,
+      "include_tags": true,
+      "include_entities": true,
+      "include_relations": true
+    },
+    "embedding": {
+      "provider": "local",
+      "model": "hash-fallback",
+      "enabled": false
+    }
+  },
+  "model_setup": {
+    "strategy": "hybrid",
+    "current_step": "apply",
+    "steps": {
+      "detect": {
+        "status": "done",
+        "message": "环境检测",
+        "updated_at": "2026-06-04T03:29:47.554Z"
+      },
+      "runtime": {
+        "status": "done",
+        "message": "运行时准备",
+        "updated_at": "2026-06-04T03:30:02.537Z"
+      },
+      "download": {
+        "status": "done",
+        "message": "模型已存在，无需重复下载",
+        "updated_at": "2026-06-05T05:22:29.509701"
+      },
+      "verify": {
+        "status": "done",
+        "message": "本地模型验证通过",
+        "updated_at": "2026-06-04T10:22:35.217648"
+      },
+      "apply": {
+        "status": "done",
+        "message": "写入系统",
+        "updated_at": "2026-06-04T03:37:38.841Z"
+      },
+      "trial": {
+        "status": "done",
+        "message": "首次试跑",
+        "updated_at": "2026-06-04T03:37:49.810Z"
+      }
+    },
+    "last_verification": {
+      "success": true,
+      "source": "local",
+      "stage": "verify",
+      "message": "本地模型验证通过",
+      "detail": "Pong!",
+      "base_url": "http://127.0.0.1:11434",
+      "checked_at": "2026-06-04T10:22:35.217648"
+    },
+    "active_download": {
+      "task_id": "8a18197a0615412a9a75f1be968ca5d8",
+      "model": "qwen2.5:1.5b",
+      "runtime_type": "ollama",
+      "status": "done",
+      "stage": "download",
+      "progress": 100,
+      "message": "模型已存在，无需重复下载",
+      "detail": "已在 Ollama 中检测到该模型，可以继续验证。",
+      "logs": [
+        "已在 Ollama 中检测到该模型，可以继续验证。"
+      ],
+      "created_at": "2026-06-04T03:42:52.347677+00:00",
+      "updated_at": "2026-06-04T03:42:52.347677+00:00",
+      "started_at": "2026-06-04T03:42:52.347677+00:00",
+      "finished_at": "2026-06-04T03:42:52.347677+00:00",
+      "process_id": null,
+      "downloaded_bytes": 0,
+      "total_bytes": 0,
+      "speed_bytes_per_second": 0,
+      "eta": "0s",
+      "current_phase": "模型已就绪"
+    },
+    "candidate_provider_id": "recommended-local-1780459659836",
+    "candidate_model": "qwen2.5:1.5b",
+    "candidate_source": "local",
+    "preferred_local_model": "qwen2.5:1.5b",
+    "preferred_cloud_model": null
+  }
+}
